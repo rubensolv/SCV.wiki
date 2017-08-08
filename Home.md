@@ -1,5 +1,20 @@
 # PVAI with Machine Learning Bot
-PVAIBot is a RTS playing bot written in Java for [MicroRTS](https://github.com/santiontanon/microrts). It has developed to MicroRTS AI Competition 2017 what will happen in the [CIG 2017](http://www.cig2017.com/).
+PVAIBot is a RTS playing bot written in Java for [MicroRTS](https://github.com/santiontanon/microrts). It has developed to MicroRTS AI Competition 2017 what will happen in the [CIG 2017](http://www.cig2017.com/).  
+ 
+PVAI was building to use a portfolio with complete strategies based in [Potfolio Greedy Search](http://www.cs.mun.ca/~dchurchill/pdf/combat13.pdf) developed by [Dave Churchill](http://www.cs.mun.ca/~dchurchill/). The strategies that make up the bot are:    
+* POWorkerRush    
+* PORangedRush        
+* POLightRush    
+* POHeavyRush    
+* RandomBiasedAI    
+* EconomyRush    
+* WorkerRushPlusPlus  
+* LightDefense    
+* RangedDefense    
+* WorkerDefense    
+* EconomyMilitaryRush    
+
+The first five strategies exists in MicroRTS and was developed by [Santiago Ontañón](http://drexel.edu/cci/contact/Faculty/Ontanon-Santiago/). The others was created to provide many different behaviours didn't present in other strategies. Each one strategy can play a game in mode standalone but your behaviour is a limited factor and the results is not good. For fix this problem, the PVAI uses a voting schema able to combine each one behaviour in a powerful strategy. This idea has based by [Leandro Soriano Marcolino](http://www.lancaster.ac.uk/staff/sorianom/index.html) and your work [Diverse randomized agents vote to win](http://teamcore.usc.edu/papers/2014/diversity-strength.pdf) where show the power of votes between different agents.
 
 *[Dependencies for Installation](https://github.com/rubensolv/PVAI-bot/wiki/Dependencies-for-Installation)    
 *[Instructions for Use](https://github.com/rubensolv/PVAI-bot/wiki/Instructions-for-Use)

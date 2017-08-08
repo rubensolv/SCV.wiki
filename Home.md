@@ -30,5 +30,9 @@ To define what strategy or combination will use, we seek to define how our enemy
 * LTD3 (based in SimpleSqrtEvaluationFunction3)    
 * Distance between our base and the enemy more closest    
 
+These information was used for training a model capable to classifying our enemy and this information was used to define the best strategy to use. So many classifiers are tested, [RandomForest](http://weka.sourceforge.net/doc.dev/weka/classifiers/trees/RandomForest.html), [NaiveBayes](http://weka.sourceforge.net/doc.dev/weka/classifiers/bayes/NaiveBayes.html) and other. However, the best results are founded in [IBk](http://weka.sourceforge.net/doc.dev/weka/classifiers/lazy/IBk.html) classifier.  
+
+During the battle, every 100 cycles, the PVAI uses the model to try classifier our opponent and based in the answer choose the best strategy for win the battle.
+
 *[Dependencies for Installation](https://github.com/rubensolv/PVAI-bot/wiki/Dependencies-for-Installation)    
 *[Instructions for Use](https://github.com/rubensolv/PVAI-bot/wiki/Instructions-for-Use)

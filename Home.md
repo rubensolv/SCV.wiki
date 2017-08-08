@@ -15,7 +15,8 @@ PVAI was building to use a portfolio with complete strategies based in [Potfolio
 * EconomyMilitaryRush    
 
 The first five strategies exists in MicroRTS and was developed by [Santiago Ontañón](http://drexel.edu/cci/contact/Faculty/Ontanon-Santiago/). The others was created to provide many different behaviours didn't present in other strategies. Each one strategy can play a game in mode standalone but your behaviour is a limited factor and the results is not good. For fix this problem, the PVAI uses a voting schema able to combine each one behaviour in a powerful strategy. This idea has based by [Leandro Soriano Marcolino](http://www.lancaster.ac.uk/staff/sorianom/index.html) and your work [Diverse randomized agents vote to win](http://teamcore.usc.edu/papers/2014/diversity-strength.pdf) where show the power of votes between different agents.   
-The number of different strategies is too big and because that the element time has became a problem, given that each one strategy need a slice of time for return your answer and this answer will go to a voting process and create the final actions for the player. 
+The number of different strategies is too big and because that the element time has became a problem, given that each one strategy need a slice of time for return your answer and this answer will go to a voting process and create the final actions for the player. In empiric tests, the size limit of portfolio was defined as four but in front of the numbers of existing strategies and the ability of their combinations was necessary a path to discovery how much and what strategies will use.
+Each strategy and combination between strategies can be created a new behaviour and this behaviour can be better if confronting a particular AI.
 
 *[Dependencies for Installation](https://github.com/rubensolv/PVAI-bot/wiki/Dependencies-for-Installation)    
 *[Instructions for Use](https://github.com/rubensolv/PVAI-bot/wiki/Instructions-for-Use)
